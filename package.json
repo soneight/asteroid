@@ -8,6 +8,8 @@
         "build": "node scripts.js build",
         "debug": "node scripts.js debug",
         "flash": "node scripts.js flash",
+        "presets": "node scripts.js presets",
+        "local": "node scripts.js local",
         "clean": "node scripts.js clean",
         "wipe-tmp": "node scripts.js wipe-tmp"
     },

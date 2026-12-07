@@ -180,7 +180,7 @@ int main( [[maybe_unused]] int argc, [[maybe_unused]] char *argv[] ) {
          };
          // rendering
          gl::clear_color( );
-         gl::clear( gle::Clearbit::Color | gle::Clearbit::Depth );
+         gl::clear( gl::field::Clear::Color | gl::field::Clear::Depth );
          // NOTE: depth mask disabled here
          stars.draw( proj * math::rotation_only( view ) );
          // player ship

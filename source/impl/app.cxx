@@ -111,20 +111,20 @@ void app::program_link_errors( glt::Program program ) {
 
 app::Stars::Stars( unsigned count ) {
    generate_Points( count );
-   vert_ = gl::shader( gle::Shader::Vertex );
-   frag_ = gl::shader( gle::Shader::Fragment );
+   gl::gen( vert_, gle::Shader::Vertex );
+   gl::gen( frag_, gle::Shader::Fragment );
    shader_source( vert_, VertShaders::Stars );
    shader_source( frag_, FragShaders::Stars );
    gl::compile( vert_ );
    shader_compile_errors( vert_ );
    gl::compile( frag_ );
    shader_compile_errors( frag_ );
-   prog_ = gl::program( );
+   gl::gen( prog_ );
    gl::attach( prog_, vert_ );
    gl::attach( prog_, frag_ );
    gl::link( prog_ );
-   gl::free( vert_ );
-   gl::free( frag_ );
+   gl::del( vert_ );
+   gl::del( frag_ );
    program_link_errors( prog_ );
    uViewProj_ = gl::get_uniform_location( prog_, "uViewProj" );
    APP_ASSERT_MSG( uViewProj_ != Uniform_Not_Found, "app: Stars::Stars uViewProj uniform not found" );
@@ -245,20 +245,20 @@ auto app::Ship::generate_Mesh(  ) -> GrowVertex {
 
 app::Ship::Ship( ) {
    auto const mesh = generate_Mesh( );
-   vert_ = gl::shader( gle::Shader::Vertex );
-   frag_ = gl::shader( gle::Shader::Fragment );
+   gl::gen( vert_, gle::Shader::Vertex );
+   gl::gen( frag_, gle::Shader::Fragment );
    shader_source( vert_, VertShaders::Ship );
    shader_source( frag_, FragShaders::Ship );
    gl::compile( vert_ );
    gl::compile( frag_ );
    shader_compile_errors( vert_ );
    shader_compile_errors( frag_ );
-   prog_ = gl::program( );
+   gl::gen( prog_ );
    gl::attach( prog_, vert_ );
    gl::attach( prog_, frag_ );
    gl::link( prog_ );
-   gl::free( vert_ );
-   gl::free( frag_ );
+   gl::del( vert_ );
+   gl::del( frag_ );
    program_link_errors( prog_ );
    uViewProj_ = gl::get_uniform_location( prog_, "uViewProj" );
    APP_ASSERT_MSG( uViewProj_ != Uniform_Not_Found, "app: Ship::Ship uViewProj uniform not found" );

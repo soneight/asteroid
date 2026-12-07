@@ -1,4 +1,4 @@
-import { Make, Text, Console }  from "@nethreed/make"
+import { Make }  from "@nethreed/make"
 
 Make.commands({
    // `usage` is built in automatically; add project-specific commands below
@@ -28,6 +28,14 @@ Make.commands({
       info: "copy user presets example if not exists",
       run() {
          Make.exec( "cp", ["-n", "CMakeUserPresets.example.json", "CMakeUserPresets.json"], [] );
+      }
+   },
+   local: {
+      run() {
+         // NOTE: expect to pass an extra argument as preset name
+         //\ `$ node --run local -- [preset name]`
+         Make.exec( "cmake", ["--preset"] );
+         Make.exec( "cmake", ["--build", "--preset"] );
       }
    },
    clean: {

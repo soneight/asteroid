@@ -22,7 +22,7 @@ if( NOT TARGET son8__overglad )
    fetchcontent_declare(
       son8__overglad
       GIT_REPOSITORY https://github.com/soneight/overglad.git
-      GIT_TAG        868a2184b623e64911782db19242c293d4d52f6a # v0.8.2
+      GIT_TAG        8f2906b7d9f4ab4af84dadc62fe7b3c006f2617f # v0.9.1
    )
    fetchcontent_makeavailable( son8__overglad )
 endif( )
@@ -34,7 +34,7 @@ if( NOT TARGET son8__windowed )
    fetchcontent_declare(
       son8__windowed
       GIT_REPOSITORY https://github.com/soneight/windowed.git
-      GIT_TAG        8bedc378ec08500981f1d27dd302c4fce0c5f9d9 # v0.6.1
+      GIT_TAG        83b8a7637378f4b55cab91d59142ade747948f17 # v0.8.0
    )
    fetchcontent_makeavailable( son8__windowed )
 endif( )
