@@ -4,9 +4,9 @@
         "name": "local-base_",
         "hidden": true,
         "cacheVariables": {
-            "FETCHCONTENT_SOURCE_DIR_SON8_MATFOURD": "/PATH_TO/soneight/matfourd",
-            "FETCHCONTENT_SOURCE_DIR_SON8_OVERGLAD": "/PATH_TO/soneight/overglad",
-            "FETCHCONTENT_SOURCE_DIR_SON8_WINDOWED": "/PATH_TO/soneight/windowed"
+            "FETCHCONTENT_SOURCE_DIR_SON8__MATFOURD": "/PATH_TO/soneight/matfourd",
+            "FETCHCONTENT_SOURCE_DIR_SON8__OVERGLAD": "/PATH_TO/soneight/overglad",
+            "FETCHCONTENT_SOURCE_DIR_SON8__WINDOWED": "/PATH_TO/soneight/windowed"
         }
     }, {
         "name": "local-debug_",

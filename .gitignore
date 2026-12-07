@@ -3,5 +3,9 @@
 # ignore temporary folders and files
 temp/
 temp.*
+# ignore root build directory
+/build/
 # ignore local cmake presets configurations
 CMakeUserPresets.json
+# ignore node installed packages
+node_modules/
